@@ -1,0 +1,8 @@
+{
+  "name": "BidSense",
+  "description": "UK Public Sector Tender Intelligence & Pricing Platform",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
